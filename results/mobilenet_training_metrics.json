@@ -1,0 +1,29 @@
+{
+    "model": "MobileNetV2",
+    "total_parameters": 2423500,
+    "transfer_epochs": 10,
+    "fine_tune_epochs": 9,
+    "transfer_validation_accuracy": 0.9471308588981628,
+    "transfer_validation_loss": 0.17245054244995117,
+    "fine_tuned_validation_accuracy": 0.9522888660430908,
+    "fine_tuned_validation_loss": 0.15422968566417694,
+    "best_validation_accuracy": 0.9548678398132324,
+    "selected_model_validation_accuracy": 0.9522888660430908,
+    "selected_model_validation_loss": 0.15422968566417694,
+    "selected_stage": "fine_tuning",
+    "training_time_minutes": 28.34559025367101,
+    "class_names": [
+        "battery",
+        "biological",
+        "brown-glass",
+        "cardboard",
+        "clothes",
+        "green-glass",
+        "metal",
+        "paper",
+        "plastic",
+        "shoes",
+        "trash",
+        "white-glass"
+    ]
+}

@@ -1,0 +1,122 @@
+[
+    {
+        "condition": "Original",
+        "test_images": 1551,
+        "accuracy": 0.723404255319149,
+        "macro_f1": 0.6760983403338395,
+        "weighted_f1": 0.7048647859485111,
+        "correct_predictions": 1122,
+        "incorrect_predictions": 429,
+        "evaluation_time_seconds": 7.241332500008866,
+        "model": "Custom CNN",
+        "accuracy_drop_pp": 0.0
+    },
+    {
+        "condition": "Low Brightness",
+        "test_images": 1551,
+        "accuracy": 0.4990328820116054,
+        "macro_f1": 0.3241154746741935,
+        "weighted_f1": 0.4180297690399702,
+        "correct_predictions": 774,
+        "incorrect_predictions": 777,
+        "evaluation_time_seconds": 8.216766207944602,
+        "model": "Custom CNN",
+        "accuracy_drop_pp": 22.437137330754357
+    },
+    {
+        "condition": "High Brightness",
+        "test_images": 1551,
+        "accuracy": 0.5203094777562862,
+        "macro_f1": 0.48038524332889004,
+        "weighted_f1": 0.5275367234015986,
+        "correct_predictions": 807,
+        "incorrect_predictions": 744,
+        "evaluation_time_seconds": 8.033986916998401,
+        "model": "Custom CNN",
+        "accuracy_drop_pp": 20.309477756286277
+    },
+    {
+        "condition": "Gaussian Noise",
+        "test_images": 1551,
+        "accuracy": 0.3546099290780142,
+        "macro_f1": 0.06512298456950237,
+        "weighted_f1": 0.21263836979877318,
+        "correct_predictions": 550,
+        "incorrect_predictions": 1001,
+        "evaluation_time_seconds": 9.604656540905125,
+        "model": "Custom CNN",
+        "accuracy_drop_pp": 36.87943262411348
+    },
+    {
+        "condition": "Gaussian Blur",
+        "test_images": 1551,
+        "accuracy": 0.6150870406189555,
+        "macro_f1": 0.5419364672949838,
+        "weighted_f1": 0.6057759743999314,
+        "correct_predictions": 954,
+        "incorrect_predictions": 597,
+        "evaluation_time_seconds": 12.020082124974579,
+        "model": "Custom CNN",
+        "accuracy_drop_pp": 10.831721470019351
+    },
+    {
+        "condition": "Original",
+        "test_images": 1551,
+        "accuracy": 0.9561573178594455,
+        "macro_f1": 0.9367074456197129,
+        "weighted_f1": 0.956280614548378,
+        "correct_predictions": 1483,
+        "incorrect_predictions": 68,
+        "evaluation_time_seconds": 17.852407208061777,
+        "model": "MobileNetV2",
+        "accuracy_drop_pp": 0.0
+    },
+    {
+        "condition": "Low Brightness",
+        "test_images": 1551,
+        "accuracy": 0.9194068343004513,
+        "macro_f1": 0.8826059853598651,
+        "weighted_f1": 0.9201767293446615,
+        "correct_predictions": 1426,
+        "incorrect_predictions": 125,
+        "evaluation_time_seconds": 15.982623500050977,
+        "model": "MobileNetV2",
+        "accuracy_drop_pp": 3.675048355899413
+    },
+    {
+        "condition": "High Brightness",
+        "test_images": 1551,
+        "accuracy": 0.9142488716956803,
+        "macro_f1": 0.8684139765162859,
+        "weighted_f1": 0.9129536123067393,
+        "correct_predictions": 1418,
+        "incorrect_predictions": 133,
+        "evaluation_time_seconds": 15.190817791968584,
+        "model": "MobileNetV2",
+        "accuracy_drop_pp": 4.190844616376522
+    },
+    {
+        "condition": "Gaussian Noise",
+        "test_images": 1551,
+        "accuracy": 0.7756286266924565,
+        "macro_f1": 0.686109982838993,
+        "weighted_f1": 0.7735045204534237,
+        "correct_predictions": 1203,
+        "incorrect_predictions": 348,
+        "evaluation_time_seconds": 16.072142499964684,
+        "model": "MobileNetV2",
+        "accuracy_drop_pp": 18.0528691166989
+    },
+    {
+        "condition": "Gaussian Blur",
+        "test_images": 1551,
+        "accuracy": 0.8839458413926499,
+        "macro_f1": 0.8527369168040989,
+        "weighted_f1": 0.8853749894229792,
+        "correct_predictions": 1371,
+        "incorrect_predictions": 180,
+        "evaluation_time_seconds": 19.55473270895891,
+        "model": "MobileNetV2",
+        "accuracy_drop_pp": 7.22114764667956
+    }
+]

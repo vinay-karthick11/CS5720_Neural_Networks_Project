@@ -1,0 +1,194 @@
+[
+    {
+        "model": "Custom CNN",
+        "actual_class": "battery",
+        "predicted_class": "battery",
+        "confidence": 0.7447056770324707,
+        "correct": true,
+        "nonzero_heatmap": true
+    },
+    {
+        "model": "MobileNetV2",
+        "actual_class": "battery",
+        "predicted_class": "battery",
+        "confidence": 0.9986282587051392,
+        "correct": true,
+        "nonzero_heatmap": true
+    },
+    {
+        "model": "Custom CNN",
+        "actual_class": "biological",
+        "predicted_class": "biological",
+        "confidence": 0.9953672885894775,
+        "correct": true,
+        "nonzero_heatmap": true
+    },
+    {
+        "model": "MobileNetV2",
+        "actual_class": "biological",
+        "predicted_class": "biological",
+        "confidence": 0.9999992847442627,
+        "correct": true,
+        "nonzero_heatmap": true
+    },
+    {
+        "model": "Custom CNN",
+        "actual_class": "brown-glass",
+        "predicted_class": "brown-glass",
+        "confidence": 0.943990170955658,
+        "correct": true,
+        "nonzero_heatmap": true
+    },
+    {
+        "model": "MobileNetV2",
+        "actual_class": "brown-glass",
+        "predicted_class": "brown-glass",
+        "confidence": 0.9999953508377075,
+        "correct": true,
+        "nonzero_heatmap": true
+    },
+    {
+        "model": "Custom CNN",
+        "actual_class": "cardboard",
+        "predicted_class": "cardboard",
+        "confidence": 0.9915452599525452,
+        "correct": true,
+        "nonzero_heatmap": true
+    },
+    {
+        "model": "MobileNetV2",
+        "actual_class": "cardboard",
+        "predicted_class": "cardboard",
+        "confidence": 1.0,
+        "correct": true,
+        "nonzero_heatmap": true
+    },
+    {
+        "model": "Custom CNN",
+        "actual_class": "clothes",
+        "predicted_class": "clothes",
+        "confidence": 0.9928638339042664,
+        "correct": true,
+        "nonzero_heatmap": true
+    },
+    {
+        "model": "MobileNetV2",
+        "actual_class": "clothes",
+        "predicted_class": "clothes",
+        "confidence": 1.0,
+        "correct": true,
+        "nonzero_heatmap": true
+    },
+    {
+        "model": "Custom CNN",
+        "actual_class": "green-glass",
+        "predicted_class": "green-glass",
+        "confidence": 0.9826825857162476,
+        "correct": true,
+        "nonzero_heatmap": true
+    },
+    {
+        "model": "MobileNetV2",
+        "actual_class": "green-glass",
+        "predicted_class": "green-glass",
+        "confidence": 0.7207207083702087,
+        "correct": true,
+        "nonzero_heatmap": true
+    },
+    {
+        "model": "Custom CNN",
+        "actual_class": "metal",
+        "predicted_class": "white-glass",
+        "confidence": 0.4776276648044586,
+        "correct": false,
+        "nonzero_heatmap": true
+    },
+    {
+        "model": "MobileNetV2",
+        "actual_class": "metal",
+        "predicted_class": "metal",
+        "confidence": 0.974736750125885,
+        "correct": true,
+        "nonzero_heatmap": true
+    },
+    {
+        "model": "Custom CNN",
+        "actual_class": "paper",
+        "predicted_class": "paper",
+        "confidence": 0.9301263689994812,
+        "correct": true,
+        "nonzero_heatmap": true
+    },
+    {
+        "model": "MobileNetV2",
+        "actual_class": "paper",
+        "predicted_class": "paper",
+        "confidence": 0.9998342990875244,
+        "correct": true,
+        "nonzero_heatmap": true
+    },
+    {
+        "model": "Custom CNN",
+        "actual_class": "plastic",
+        "predicted_class": "plastic",
+        "confidence": 0.8048607707023621,
+        "correct": true,
+        "nonzero_heatmap": true
+    },
+    {
+        "model": "MobileNetV2",
+        "actual_class": "plastic",
+        "predicted_class": "plastic",
+        "confidence": 0.9966957569122314,
+        "correct": true,
+        "nonzero_heatmap": true
+    },
+    {
+        "model": "Custom CNN",
+        "actual_class": "shoes",
+        "predicted_class": "battery",
+        "confidence": 0.7657210826873779,
+        "correct": false,
+        "nonzero_heatmap": true
+    },
+    {
+        "model": "MobileNetV2",
+        "actual_class": "shoes",
+        "predicted_class": "shoes",
+        "confidence": 0.9999440908432007,
+        "correct": true,
+        "nonzero_heatmap": true
+    },
+    {
+        "model": "Custom CNN",
+        "actual_class": "trash",
+        "predicted_class": "white-glass",
+        "confidence": 0.5706217885017395,
+        "correct": false,
+        "nonzero_heatmap": true
+    },
+    {
+        "model": "MobileNetV2",
+        "actual_class": "trash",
+        "predicted_class": "trash",
+        "confidence": 0.9999980926513672,
+        "correct": true,
+        "nonzero_heatmap": true
+    },
+    {
+        "model": "Custom CNN",
+        "actual_class": "white-glass",
+        "predicted_class": "white-glass",
+        "confidence": 0.4331311285495758,
+        "correct": true,
+        "nonzero_heatmap": true
+    },
+    {
+        "model": "MobileNetV2",
+        "actual_class": "white-glass",
+        "predicted_class": "white-glass",
+        "confidence": 0.9977056384086609,
+        "correct": true,
+        "nonzero_heatmap": true
+    }
+]

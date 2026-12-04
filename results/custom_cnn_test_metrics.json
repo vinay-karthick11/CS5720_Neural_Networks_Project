@@ -1,0 +1,16 @@
+{
+    "model": "Custom CNN",
+    "test_images": 1551,
+    "test_accuracy": 0.723404255319149,
+    "test_loss": 0.8938774466514587,
+    "macro_precision": 0.7208697290953276,
+    "macro_recall": 0.6604069545315215,
+    "macro_f1": 0.6760983403338395,
+    "weighted_f1": 0.7048647859485111,
+    "total_parameters": 424300,
+    "model_size_mb": 4.938945770263672,
+    "inference_time_seconds": 7.091338166384958,
+    "average_inference_ms": 4.572107134999973,
+    "correct_predictions": 1122,
+    "incorrect_predictions": 429
+}

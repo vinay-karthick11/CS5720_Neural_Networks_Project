@@ -1,0 +1,15 @@
+{
+    "model": "Custom CNN",
+    "total_parameters": 424300,
+    "number_of_classes": 12,
+    "batch_size": 16,
+    "maximum_epochs": 25,
+    "completed_epochs": 25,
+    "learning_rate": 0.001,
+    "best_epoch_by_validation_loss": 21,
+    "best_validation_accuracy": 0.7266280055046082,
+    "selected_model_validation_accuracy": 0.7214699983596802,
+    "minimum_validation_loss": 0.8603817224502563,
+    "training_time_seconds": 8057.264097213745,
+    "training_time_minutes": 134.28773495356242
+}

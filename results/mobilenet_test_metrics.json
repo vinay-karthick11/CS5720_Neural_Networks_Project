@@ -1,0 +1,16 @@
+{
+    "model": "MobileNetV2",
+    "test_images": 1551,
+    "test_accuracy": 0.9561573178594455,
+    "test_loss": 0.14564326405525208,
+    "macro_precision": 0.9392249248826959,
+    "macro_recall": 0.9348647224898196,
+    "macro_f1": 0.9367074456197129,
+    "weighted_f1": 0.956280614548378,
+    "total_parameters": 2423500,
+    "model_size_mb": 22.577584266662598,
+    "inference_time_seconds": 16.009848999790847,
+    "average_inference_ms": 10.32227530611918,
+    "correct_predictions": 1483,
+    "incorrect_predictions": 68
+}

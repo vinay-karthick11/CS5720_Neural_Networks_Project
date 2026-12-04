@@ -1,0 +1,13 @@
+Class,train,val,test
+battery,756,94,95
+biological,788,98,99
+brown-glass,485,61,61
+cardboard,713,89,89
+clothes,4259,532,533
+green-glass,489,63,62
+metal,615,77,77
+paper,840,105,105
+plastic,691,87,86
+shoes,1582,197,198
+trash,558,70,69
+white-glass,618,78,77
